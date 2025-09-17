@@ -1,0 +1,18 @@
+// Print "..." to autofill not written types in section
+
+#replaceIN (find names with "$")
+.xml
+...
+
+#NOreplaceIN (do nothing in this files)
+.svg .png .ttf .ico .version .MainDispatcherFactory
+.CoroutineExceptionHandler .orig .prof .profm .kotlin_builtins
+.binarypb .dex .gz
+
+
+#replaceNAME (replace names with "$" in other files)
+.xml
+...
+
+#NOreplaceNAME (do nothing with this files)
+.smali
